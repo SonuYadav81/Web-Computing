@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f7fa;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  color: white;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+  letter-spacing: 1px;
+}
+header p {
+  margin-top: 8px;
+  font-size: 1.1em;
+  opacity: 0.9;
+}
+
+/* NAVIGATION BAR */
+nav {
+  background-color: #023e8a;
+  display: flex;
+  justify-content: center;
+  padding: 12px 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 25px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #ffd60a;
+}
+
+/* BOOK CONTAINER */
+.book-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px 20px;
+  gap: 25px;
+}
+.book {
+  background-color: white;
+  border-radius: 12px;
+  width: 230px;
+  padding: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.book:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+.book img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.book h3 {
+  color: #023e8a;
+  margin: 12px 0 6px;
+  font-size: 1.05em;
+}
+.book p {
+  color: #555;
+  font-size: 14px;
+  margin: 0;
+}
+.price {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #00b4d8;
+  font-size: 16px;
+}
+
+/* FOOTER */
+footer {
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  letter-spacing: 0.5px;
+}
